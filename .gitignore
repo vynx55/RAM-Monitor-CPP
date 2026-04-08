@@ -1,5 +1,7 @@
+x64/
+Debug/
+Release/
 *.exe
 *.obj
 *.pdb
 .vs/
-out/

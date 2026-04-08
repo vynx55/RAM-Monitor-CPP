@@ -1,3 +1,0 @@
-﻿  Proyecto.cpp
-C:\Users\alesi\OneDrive\Desktop\Proyecto\Proyecto\Proyecto.cpp(49,19): warning C4244: 'inicializando': conversión de 'double' a 'int'; posible pérdida de datos
-  Proyecto.vcxproj -> C:\Users\alesi\OneDrive\Desktop\Proyecto\x64\Debug\Proyecto.exe
